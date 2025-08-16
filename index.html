@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Vigneshkumar R | Appian Certified Senior Developer</title>
+  <meta name="description" content="Portfolio of Vigneshkumar Radhakrishnan — Appian Certified Senior Developer & Low‑Code Engineer. Riyadh‑based, building end‑to‑end Appian solutions (Records, Process Models, SAIL, Integrations)." />
+  <meta name="author" content="Vigneshkumar Radhakrishnan" />
+  <meta property="og:title" content="Vigneshkumar R | Appian Certified Senior Developer" />
+  <meta property="og:description" content="Low‑code builder focused on Appian — Records, SAIL, Process Models, Integrations, DevOps hygiene." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://vigneshkumar-r.github.io" />
+  <meta property="og:image" content="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='630'%3E%3Crect width='100%25' height='100%25' fill='%230a0f1a'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23a7f3d0' font-family='Inter,system-ui,Segoe UI,Roboto,Arial' font-size='64'%3EVIGNESHKUMAR R%3C/text%3E%3Ctext x='50%25' y='70%25' dominant-baseline='middle' text-anchor='middle' fill='%239be5c8' font-family='Inter,system-ui,Segoe UI,Roboto,Arial' font-size='32'%3EAppian Certified Senior Developer%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect rx='22' ry='22' width='100' height='100' fill='%230a0f1a'/%3E%3Ctext x='50' y='58' font-size='58' text-anchor='middle' fill='%23a7f3d0' font-family='Inter,system-ui,Segoe UI,Roboto,Arial'%3EVR%3C/text%3E%3C/svg%3E" />
+
+  <!-- Fonts (system stack) and AOS for animations -->
+  <link rel="preconnect" href="https://unpkg.com" crossorigin>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+
+  <style>
+    :root {
+      --bg: #0a0f1a;           /* near-black */
+      --panel: #0f1725;        /* dark slate */
+      --ink: #e6f4f1;          /* near white */
+      --muted: #a9b8c9;        /* soft gray */
+      --brand: #34d399;        /* emerald */
+      --brand-2: #22d3ee;      /* cyan */
+      --chip: rgba(34,211,238,0.12);
+      --ring: rgba(52,211,153,0.35);
+      --shadow: 0 10px 40px rgba(0,0,0,0.35);
+      --radius: 18px;
+      --radius-lg: 28px;
+      --maxw: 1100px;
+    }
+
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      background: radial-gradient(1200px 1200px at 20% -10%, rgba(34,211,238,0.15), transparent 60%),
+                  radial-gradient(1000px 800px at 90% 10%, rgba(52,211,153,0.12), transparent 50%),
+                  var(--bg);
+      color: var(--ink);
+      font-family: Inter, system-ui, Segoe UI, Roboto, Arial, sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: var(--brand-2); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* Layout */
+    .container { width: 100%; max-width: var(--maxw); margin: 0 auto; padding: 0 20px; }
+    header {
+      position: sticky; top: 0; z-index: 40; backdrop-filter: blur(8px);
+      background: linear-gradient(180deg, rgba(10,15,26,0.85), rgba(10,15,26,0.35));
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; height: 70px; }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .brand-logo { width: 42px; height: 42px; border-radius: 12px; background: linear-gradient(135deg, var(--brand), var(--brand-2)); display:flex; align-items:center; justify-content:center; box-shadow: var(--shadow); }
+    .brand-logo span { font-weight: 800; color: #0a0f1a; }
+    .nav a { margin-left: 18px; font-weight: 600; color: var(--muted); }
+    .nav a.active { color: var(--ink); }
+    .btn {
+      display: inline-flex; align-items: center; gap: 10px; padding: 12px 16px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.08);
+      background: linear-gradient(135deg, rgba(34,211,238,0.12), rgba(52,211,153,0.12));
+      color: var(--ink); font-weight: 700; letter-spacing: 0.2px; box-shadow: var(--shadow);
+    }
+    .btn:hover { border-color: rgba(255,255,255,0.18); transform: translateY(-1px); }
+
+    /* Hero */
+    .hero { padding: 64px 0 42px; }
+    .hero-grid { display: grid; grid-template-columns: 1.35fr 1fr; gap: 30px; align-items: center; }
+    .card { background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.00)); border: 1px solid rgba(255,255,255,0.08); border-radius: var(--radius-lg); box-shadow: var(--shadow); }
+    .hero .card { padding: 28px; }
+    .title { font-size: clamp(28px, 4vw, 48px); line-height: 1.1; margin: 12px 0 8px; }
+    .subtitle { color: var(--muted); font-size: clamp(15px, 2.2vw, 18px); }
+    .chips { display:flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+    .chip { padding: 8px 12px; background: var(--chip); border: 1px solid rgba(34,211,238,0.25); border-radius: 999px; font-weight: 600; font-size: 13px; }
+    .hero-cta { display:flex; gap: 12px; flex-wrap: wrap; margin-top: 22px; }
+
+    /* Sections */
+    section { padding: 56px 0; }
+    h2 { font-size: clamp(22px, 3vw, 30px); margin: 0 0 14px; }
+    .section-lead { color: var(--muted); margin-bottom: 22px; }
+    .grid { display: grid; gap: 18px; }
+    .grid.cols-3 { grid-template-columns: repeat(3, 1fr); }
+    .grid.cols-2 { grid-template-columns: repeat(2, 1fr); }
+
+    .tile { background: var(--panel); border: 1px solid rgba(255,255,255,0.06); border-radius: var(--radius); padding: 18px; box-shadow: var(--shadow); }
+    .tile h3 { margin: 0 0 6px; font-size: 18px; }
+    .meta { font-size: 14px; color: var(--muted); }
+
+    /* Timeline */
+    .timeline { position: relative; padding-left: 18px; }
+    .timeline:before { content: ""; position: absolute; left: 6px; top: 0; bottom: 0; width: 2px; background: linear-gradient(180deg, var(--brand), transparent); }
+    .t-item { position: relative; padding-left: 16px; margin-bottom: 18px; }
+    .t-item:before { content: ""; position: absolute; left: -2px; top: 8px; width: 10px; height: 10px; border-radius: 999px; background: var(--brand); box-shadow: 0 0 0 4px rgba(52,211,153,0.15); }
+
+    /* LinkedIn badge wrapper */
+    .badge-wrap { display:flex; align-items:center; justify-content:center; padding: 12px; border-radius: var(--radius); border: 1px dashed rgba(255,255,255,0.15);
+      background: linear-gradient(180deg, rgba(34,211,238,0.05), rgba(52,211,153,0.05)); }
+
+    /* Footer */
+    footer { padding: 32px 0; color: var(--muted); font-size: 14px; }
+
+    /* Utilities */
+    .row { display:flex; gap: 12px; flex-wrap: wrap; }
+    .center { text-align:center; }
+    .right { text-align:right; }
+
+    /* Responsive */
+    @media (max-width: 920px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      .grid.cols-3 { grid-template-columns: 1fr 1fr; }
+      .grid.cols-2 { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 520px) {
+      .nav a { display: none; }
+    }
+
+    /* Print-friendly resume view */
+    @media print {
+      header, .hero-cta, .badge-wrap, .download-links, .footer-actions { display:none !important; }
+      body { background: #fff; color: #111; }
+      .card, .tile { border: 1px solid #ddd; box-shadow: none; }
+      a { color: #111; text-decoration: none; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="brand-logo" aria-hidden="true"><span>VR</span></div>
+        <div>
+          <div style="font-weight:800; letter-spacing:.2px">Vigneshkumar R</div>
+          <div class="meta">Appian Certified Senior Developer · Low‑Code Engineer</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about" class="active">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#certs">Certifications</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="card" data-aos="fade-up" data-aos-duration="700">
+          <div class="chips">
+            <span class="chip">Appian · SAIL · Records · PM</span>
+            <span class="chip">Low‑Code Delivery</span>
+            <span class="chip">Integrations (REST/SOAP)</span>
+            <span class="chip">SQL · Java · Git</span>
+          </div>
+          <h1 class="title">Designing and shipping Appian solutions that feel handcrafted</h1>
+          <p class="subtitle">I build secure, maintainable Appian applications end‑to‑end — data models &amp; records, process models, SAIL UIs, integrations, and deployment hygiene. Focused on business impact, performance, and delightful UX.</p>
+          <div class="hero-cta">
+            <a class="btn" href="https://www.linkedin.com/in/vigneshkumar-r/" target="_blank" rel="noopener">View LinkedIn</a>
+            <a class="btn" href="#contact">Work with me</a>
+            <button class="btn" onclick="window.print()" title="Print a resume snapshot">Print résumé</button>
+          </div>
+        </div>
+        <div class="card" data-aos="zoom-in" data-aos-duration="700">
+          <div class="badge-wrap">
+            <!-- Official LinkedIn profile badge (loads live public data) -->
+            <div class="LI-profile-badge" data-version="v1" data-size="large" data-locale="en_US" data-type="vertical" data-theme="dark" data-vanity="vigneshkumar-r">
+              <a class="LI-simple-link" href='https://www.linkedin.com/in/vigneshkumar-r?trk=profile-badge'>Vigneshkumar R</a>
+            </div>
+          </div>
+          <div class="download-links center" style="padding:12px"><span class="meta">Find more on <a href="https://www.linkedin.com/in/vigneshkumar-r/" target="_blank" rel="noopener">LinkedIn</a></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <h2 data-aos="fade-right">About</h2>
+        <p class="section-lead" data-aos="fade-right" data-aos-delay="80">
+          Senior Software Engineer (Appian) crafting business‑critical workflows and record‑centric experiences. I combine crisp SAIL design, robust process modeling, and pragmatic integration patterns to simplify complex operations.
+        </p>
+        <div class="grid cols-3">
+          <div class="tile" data-aos="fade-up">
+            <h3>What I do</h3>
+            <ul>
+              <li>End‑to‑end Appian delivery — Records, PM, SAIL, Sites</li>
+              <li>Data design — CDT/Data Store modeling, sync strategies</li>
+              <li>Integrations — REST/SOAP, Web APIs, RPA hand‑offs</li>
+              <li>Quality — guardrails, test harnesses, release hygiene</li>
+            </ul>
+          </div>
+          <div class="tile" data-aos="fade-up" data-aos-delay="60">
+            <h3>How I work</h3>
+            <ul>
+              <li>Product mindset — outcomes first, features second</li>
+              <li>Performance — pagination, query rules, record-level caching</li>
+              <li>Security — row‑level access, groups, SSO, auditability</li>
+              <li>Documentation — ADRs, playbooks, runbooks</li>
+            </ul>
+          </div>
+          <div class="tile" data-aos="fade-up" data-aos-delay="120">
+            <h3>Toolbelt</h3>
+            <ul>
+              <li>Appian 23.x+/24.x, FitNesse for Appian</li>
+              <li>SQL (Postgres/Oracle), Java basics, JavaScript</li>
+              <li>Git/GitHub, CI/CD, Postman, Draw.io, JIRA</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="container">
+        <h2 data-aos="fade-right">Experience</h2>
+        <p class="section-lead" data-aos="fade-right" data-aos-delay="80">Highlights from teams I’ve contributed to.</p>
+        <div class="grid cols-2">
+          <div class="tile" data-aos="fade-up">
+            <h3>SRC (A PIF Company) · Senior Software Engineer</h3>
+            <div class="meta">Riyadh, Saudi Arabia · Appian delivery across Records, PM, SAIL and Integrations for credit & operations workflows.</div>
+            <ul>
+              <li>Built record‑centric experiences with intuitive SAIL UIs and robust data sync.</li>
+              <li>Optimized process models and escalations for throughput and resiliency.</li>
+              <li>Hardened access model with groups and record‑level security.</li>
+            </ul>
+          </div>
+          <div class="tile" data-aos="fade-up" data-aos-delay="60">
+            <h3>Prior engagements</h3>
+            <div class="meta">Partnered with teams at PROVEN Consult, HSBC, Coforge, Accenture, Pfizer, and Wipro on low‑code and integration workstreams.</div>
+            <ul>
+              <li>Delivered Appian modules, migration utilities, and deployment pipelines.</li>
+              <li>Worked across banking and enterprise domains with strict SLAs.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="tile" data-aos="fade-up" style="margin-top:14px">
+          <h3>Snapshot timeline</h3>
+          <div class="timeline">
+            <div class="t-item"><strong>2024–2025</strong> — Senior Software Engineer, SRC (Appian)</div>
+            <div class="t-item"><strong>Earlier</strong> — Low‑code engineering across consulting and enterprise teams (Appian focus)</div>
+          </div>
+          <div class="meta">Note: This portfolio mirrors public information from LinkedIn and other public sources and does not disclose confidential project details.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container">
+        <h2 data-aos="fade-right">Skills</h2>
+        <div class="grid cols-3">
+          <div class="tile" data-aos="zoom-in">
+            <h3>Appian</h3>
+            <div class="row">
+              <span class="chip">Records</span>
+              <span class="chip">SAIL</span>
+              <span class="chip">Process Models</span>
+              <span class="chip">Sites</span>
+              <span class="chip">Interfaces</span>
+              <span class="chip">Plug‑ins</span>
+            </div>
+          </div>
+          <div class="tile" data-aos="zoom-in" data-aos-delay="60">
+            <h3>Engineering</h3>
+            <div class="row">
+              <span class="chip">SQL</span>
+              <span class="chip">Java</span>
+              <span class="chip">REST/SOAP</span>
+              <span class="chip">Version Control</span>
+              <span class="chip">CI/CD</span>
+              <span class="chip">Testing</span>
+            </div>
+          </div>
+          <div class="tile" data-aos="zoom-in" data-aos-delay="120">
+            <h3>Ways of working</h3>
+            <div class="row">
+              <span class="chip">Agile</span>
+              <span class="chip">Code Reviews</span>
+              <span class="chip">Docs & Runbooks</span>
+              <span class="chip">Stakeholder Comms</span>
+              <span class="chip">Production Support</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="certs">
+      <div class="container">
+        <h2 data-aos="fade-right">Certifications</h2>
+        <div class="grid cols-2">
+          <div class="tile" data-aos="fade-up">
+            <h3>Appian Certified Senior Developer</h3>
+            <div class="meta">Demonstrates advanced proficiency across Appian design, records, integrations, and process automation.</div>
+          </div>
+          <div class="tile" data-aos="fade-up" data-aos-delay="60">
+            <h3>Additional credentials</h3>
+            <div class="meta">Java, SQL and low‑code delivery best‑practices — details on LinkedIn profile.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <h2 data-aos="fade-right">Selected Highlights</h2>
+        <div class="grid cols-3">
+          <article class="tile" data-aos="fade-up">
+            <h3>Record‑centric workspace</h3>
+            <p class="meta">Designed a record‑first workspace with smart filters, related actions, and audit‑ready views to cut swivel‑chair ops by ~30%.</p>
+          </article>
+          <article class="tile" data-aos="fade-up" data-aos-delay="60">
+            <h3>Process model refactor</h3>
+            <p class="meta">Re‑modeled complex PMs to be event‑driven and resilient with SLAs, improving throughput and reducing retries.</p>
+          </article>
+          <article class="tile" data-aos="fade-up" data-aos-delay="120">
+            <h3>Integration hardening</h3>
+            <p class="meta">Hardened REST integrations with token refresh, retry/backoff, and traceability to stabilize downstream calls.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="container">
+        <h2 data-aos="fade-right">Education</h2>
+        <div class="tile" data-aos="fade-up">
+          <h3>Anna University, Chennai</h3>
+          <div class="meta">Computer Science stream — foundational algorithms, databases, and software engineering.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <h2 data-aos="fade-right">Let’s build</h2>
+        <div class="grid cols-2">
+          <div class="tile" data-aos="fade-up">
+            <h3>Contact</h3>
+            <p>Best way to reach me is on <a href="https://www.linkedin.com/in/vigneshkumar-r/" target="_blank" rel="noopener">LinkedIn</a> or email.</p>
+            <p class="row">
+              <a class="btn" href="https://www.linkedin.com/in/vigneshkumar-r/" target="_blank" rel="noopener">Message on LinkedIn</a>
+            </p>
+            <p class="meta">Riyadh · Open to Appian consulting, design reviews, and delivery leadership.</p>
+          </div>
+          <div class="tile" data-aos="fade-up" data-aos-delay="60">
+            <h3>Quick links</h3>
+            <ul>
+              <li><a href="#about">About</a></li>
+              <li><a href="#experience">Experience</a></li>
+              <li><a href="#skills">Skills</a></li>
+              <li><a href="#certs">Certifications</a></li>
+              <li><a href="#projects">Highlights</a></li>
+              <li><a href="#education">Education</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-actions">
+      <div class="row" style="align-items:center; justify-content:space-between">
+        <div class="meta">© <span id="y"></span> Vigneshkumar R · Built with semantic HTML & a sprinkle of AOS</div>
+        <div class="row">
+          <a class="btn" href="data:text/vcard;charset=utf-8,BEGIN%3AVCARD%0AVERSION%3A3.0%0AN%3ARadhakrishnan%3BVigneshkumar%0AFN%3AVigneshkumar%20Radhakrishnan%0AORG%3ASRC%0ATITLE%3ASenior%20Software%20Engineer%20(Appian)%0AURL%3Ahttps%3A%2F%2Fwww.linkedin.com%2Fin%2Fvigneshkumar-r%2F%0A          <a class="btn" href="#" id="toTop">Back to top</a>
+        </div>
+      </div>
+    </div>
+    <div class="container center" style="margin-top:12px">
+      <small class="meta">This site shows public, non‑confidential information. For the most accurate & complete profile, see LinkedIn.</small>
+    </div>
+  </footer>
+
+  <!-- AOS & LinkedIn badge scripts -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script async defer src="https://platform.linkedin.com/badges/js/profile.js"></script>
+  <script>
+    AOS.init({ once: true });
+    document.getElementById('y').textContent = new Date().getFullYear();
+    document.getElementById('toTop').addEventListener('click', function (e) { e.preventDefault(); window.scrollTo({top:0, behavior:'smooth'}); });
+
+    // Simple active nav state based on scroll position
+    const sections = ['about','experience','skills','certs','projects','education','contact'];
+    const navLinks = Array.from(document.querySelectorAll('header nav a'));
+    const inView = id => {
+      const el = document.getElementById(id); if (!el) return false;
+      const rect = el.getBoundingClientRect();
+      return rect.top < window.innerHeight * 0.35 && rect.bottom >= window.innerHeight * 0.3;
+    };
+    const onScroll = () => {
+      const current = sections.find(inView) || 'about';
+      navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === `#${current}`));
+    };
+    document.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  </script>
+
+  <!-- Structured data (SEO) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Vigneshkumar Radhakrishnan",
+    "jobTitle": "Senior Software Engineer (Appian)",
+    "url": "https://vigneshkumar-r.github.io",
+    "sameAs": [
+      "https://www.linkedin.com/in/vigneshkumar-r/"
+    ],
+    "worksFor": {
+      "@type": "Organization",
+      "name": "SRC"
+    },
+    "knowsAbout": ["Appian", "Low-Code", "Business Process Management", "SAIL", "Process Models", "Records", "Integrations", "SQL", "Java"]
+  }
+  </script>
+</body>
+</html>
